@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Untitled</title>
+  
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!-- === ここから <body> に貼り付け === -->
+<style>
+  body { margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Noto Sans JP, Helvetica, Arial; background:#f3f4f6; color:#111827; }
+  .container { max-width: 1200px; margin:0 auto; padding:16px; }
+  h1 { font-size:28px; font-weight:700; text-align:center; margin-bottom:20px; }
+
+  .tournament-bracket { display:flex; justify-content:space-between; gap:16px; overflow-x:auto; }
+
+  .round { display:flex; flex-direction:column; align-items:center; gap:12px; min-width:200px; }
+  .round-title { font-size:18px; font-weight:700; text-align:center; padding:8px; background:#e5e7eb; border-radius:8px; margin-bottom:8px; }
+
+  .match { background:#f8f9fa; border-radius:8px; padding:10px; width:100%; text-align:center; cursor:pointer; transition:background .2s; }
+  .match:hover { background:#e0e7ff; }
+
+  .team { display:block; margin:4px 0; font-weight:500; }
+
+  .champion { display:flex; flex-direction:column; align-items:center; justify-content:center; margin-top:20px; }
+  .trophy .box { background:#fef3c7; border:2px solid #fde68a; padding:16px; border-radius:10px; text-align:center; }
+  .trophy img { display:block; margin:0 auto 8px; border-radius:8px; max-width:100%; }
+  .trophy h2 { color:#b45309; margin:0 0 8px; }
+</style>
+
+<div class="container">
+  <h1>b-boy park 2001</h1>
+  <div class="tournament-bracket">
+
+    <!-- 1回戦 -->
+    <div class="round">
+      <div class="round-title">1回戦</div>
+      <div class="match" onclick="window.open('https://youtu.be/ILkhbqrWm50?si=45_BZH_mMKR3YBrR','_blank')"><div class="team">KREVA</div><div class="team">玉露</div></div>
+      <div class="match" onclick=><div class="team">FRONT</div><div class="team">？？？</div></div>
+      <div class="match" onclick="window.open('https://youtu.be/rLFhlLGTYmU?si=HF5uhg0gvgqkLnV5','_blank')"><div class="team">KENSHIN</div><div class="team">HIBIKI</div></div>
+      <div class="match" onclick="window.open('https://youtu.be/LuzCcNRx2VQ?si=Flttng5Mi-dnhebM','_blank')"><div class="team">般若</div><div class="team">PRE</div></div>
+      <div class="match" onclick="window.open(' https://youtu.be/goJCHzQ4LHI?si=caZ60ybkifPkdLyr','_blank')"><div class="team">KIN DA SHER ROCK</div><div class="team">GOLN</div></div>
+      <div class="match" onclick="window.open('https://youtu.be/ZvT6cq-LIi0?si=82GC-D2opgaxW0XS','_blank')"><div class="team">晋平太</div><div class="team">TAICHO</div></div>
+      <div class="match" onclick="window.open('https://youtu.be/dmMLGog7lCo?si=JDkpApXAJGloRqVB?t=170','_blank')"><div class="team">MOTOI</div><div class="team">ジゾー</div></div>
+      <div class="match" onclick=><div class="team">？？？</div><div class="team">？？？</div></div>
+    </div>
+
+    <!-- 準々決勝 -->
+    <div class="round">
+      <div class="round-title">準々決勝</div>
+      <div class="match" onclick="window.open('https://youtu.be/keS2OOCYNhw?si=SKIoH7a0Z5W2VZsa','_blank')"><div class="team">KREVA</div><div class="team">FRONT</div></div>
+      <div class="match" onclick="window.open('https://youtu.be/s4fQ5HX_Hbg?si=Dgd4a4fyA887jEKv','_blank')"><div class="team">般若</div><div class="team">KENSHIN</div></div>
+      <div class="match" onclick="window.open('https://youtu.be/-CtB9lCl54g?si=V-nmtxAZ6JXoHtD7','_blank')"><div class="team">KIN DA SHER ROCK</div><div class="team">晋平太</div></div>
+      <div class="match" onclick="window.open(' https://www.nicovideo.jp/watch/sm13088129?ref=nicoiphone_line','_blank')"><div class="team">MOTOI</div><div class="team">？？？</div></div>
+    </div>
+
+    <!-- 準決勝 -->
+    <div class="round">
+      <div class="round-title">準決勝</div>
+      <div class="match" onclick="window.open('https://youtu.be/UgUgBG4Ywyo?si=t9lmNW4b2I4OOYnL','_blank')"><div class="team">KREVA</div><div class="team">KENSHIN</div></div>
+      <div class="match" onclick="window.open(' https://youtu.be/yfeUUn2szj0?si=aeN0wWVAIL-QyFhw','_blank')"><div class="team">MOTOI</div><div class="team">KIN DA SHER ROCK</div></div>
+    </div>
+
+    <!-- 決勝 -->
+    <div class="round">
+      <div class="round-title">決勝</div>
+      <div class="match" onclick="window.open(' https://youtu.be/wfCBv6urSNo?si=sZGHLksy78aqMN-O','_blank')"><div class="team">KIN DA SHER ROCK</div><div class="team">KREVA</div></div>
+    </div>
+
+    <!-- 優勝 -->
+    <div class="round champion">
+      <div class="trophy">
+        <h2>優勝</h2>
+        <div class="box">
+          <img src="https://assets.st-note.com/img/1641911131070-Yf0RmfBnP9.jpg?width=800" alt="優勝トロフィー">
+          <div style="font-size:18px; font-weight:700;">KREVA</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+<!-- === ここまで === -->
+<!-- partial -->
+  
+</body>
+</html>
